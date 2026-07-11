@@ -1,0 +1,9 @@
+project: clock
+target: fuzz_clock
+cmds:
+  - cmd: /mayhem/fuzz_clock
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/fuzz_clock.dict
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_clock/testsuite
